@@ -141,9 +141,8 @@ def train_optimized():
         val=True,
         plots=False,             # 禁用自动绑图（避免字体问题）
         exist_ok=True,
-        overwrite=True,
         
-        # ===== 实验名称 =====
+        # ===== 其他优化 =====
         name='traffic_sign_optimized',  # ⭐ 新名称，不覆盖旧结果
         project='runs/detect',
         
