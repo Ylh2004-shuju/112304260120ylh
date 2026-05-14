@@ -1,0 +1,31 @@
+# YOLOv8 数据集配置 - 修复版（使用绝对路径）
+# =============================================
+
+# 数据集根目录（绝对路径）
+path: D:\机器学习实验3\第4次实验数据及提交格式 (1)
+
+# 训练集、验证集、测试集路径（相对于path）
+train: train/images
+val: val/images
+test: test/images
+
+# 类别数量
+nc: 15
+
+# 类别名称
+names:
+  0: Green Light
+  1: Red Light
+  2: Speed Limit 10
+  3: Speed Limit 100
+  4: Speed Limit 110
+  5: Speed Limit 120
+  6: Speed Limit 20
+  7: Speed Limit 30
+  8: Speed Limit 40
+  9: Speed Limit 50
+  10: Speed Limit 60
+  11: Speed Limit 70
+  12: Speed Limit 80
+  13: Speed Limit 90
+  14: Stop
