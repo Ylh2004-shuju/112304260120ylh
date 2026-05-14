@@ -10,6 +10,18 @@ digit-recognizer/
 *.hdf5
 *.pkl
 *.joblib
+*.pt
+*.torchscript
+*.onnx
+
+# 数据集目录
+第4次实验数据及提交格式 (1)/
+
+# 训练结果
+runs/
+
+# 结果文件
+results/
 
 # Python
 __pycache__/
